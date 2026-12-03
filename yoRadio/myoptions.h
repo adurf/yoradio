@@ -2,7 +2,7 @@
 #ifndef myoptions_h
 #define myoptions_h
 
-#define L10N_LANGUAGE PL
+#define L10N_LANGUAGE EN
 
 #define DSP_MODEL DSP_ST7796
 #define DSP_HSPI true
