@@ -18,9 +18,6 @@
 #define TS_RST 25
 
 #define I2S_INTERNAL true
-#define I2S_DOUT 255
-#define I2S_BCLK 255
-#define I2S_LRC 255
 #define MUTE_PIN 4
 #define MUTE_VAL HIGH
 
