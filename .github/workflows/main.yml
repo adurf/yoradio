@@ -1,4 +1,5 @@
-# .github/workflows/build.yml
+
+        # .github/workflows/build.yml
 name: Build yoRadio
 
 on:
@@ -23,6 +24,11 @@ jobs:
           arduino-cli core update-index
           arduino-cli core install esp32:esp32@2.0.17
 
+      - name: Install Libraries
+        run: |
+          arduino-cli lib update-index
+          arduino-cli lib install "Adafruit GFX Library"
+
       - name: Compile yoRadio
         run: arduino-cli compile --fqbn esp32:esp32:esp32:PartitionScheme=min_spiffs --output-dir build yoRadio
 
@@ -31,3 +37,4 @@ jobs:
         with:
           name: yoradio-firmware
           path: build/*.bin
+  
